@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flipkart - Scraping Practice</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="logo">
+          <h1>Flipkart</h1>
+          <span>Scraping Practice</span>
+        </div>
+        <div class="search-box">
+          <input
+            type="text"
+            placeholder="Search for products, brands and more"
+          />
+          <button>Search</button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="navbar">
+      <div class="container">
+        <ul>
+          <li><a href="#electronics">Electronics</a></li>
+          <li><a href="#fashion">Fashion</a></li>
+          <li><a href="#home">Home & Kitchen</a></li>
+          <li><a href="#grocery">Grocery</a></li>
+          <li><a href="#books">Books</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="main-content">
+      <div class="container">
+        <div class="products-grid" id="products-grid">
+          <!-- Products will be dynamically loaded here -->
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
